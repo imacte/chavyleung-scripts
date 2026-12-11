@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "upstream": "chavyleung/scripts",
-  "base_commit": "82fdc7e6b61aff9bd7fcda2fb83b611f12ec9e1f",
+  "base_commit": "c157fb7c97e319a026fdef372ea6ff06fb69afc6",
   "role": "boxjs",
   "releases": [],
   "managed_paths": [
