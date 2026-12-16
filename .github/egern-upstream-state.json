@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "chavyleung/scripts",
   "branch": "master",
-  "upstream_commit": "656ff97deb884f7964b2ebf1031894a5d8945ec4",
+  "upstream_commit": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
   "mode": "merge-upstream",
-  "checked_at": "2026-12-11T15:40:18.447Z"
+  "checked_at": "2026-12-16T08:47:04.525Z"
 }
